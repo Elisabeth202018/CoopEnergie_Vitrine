@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CoopEnergie | Le Solaire Collaboratif</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav>
+        <div class="site-logo">CoopEnergie ●</div>
+        <a href="#formulaire" class="btn-nav">Rejoindre l'enquête</a>
+      </nav>
+
+      <div class="hero-section">
+        <h1>
+          Le soleil brille pour <span class="highlight">tout le monde</span>.
+        </h1>
+        <p>
+          Unissez vos forces pour acquérir vos kits solaires 30% moins cher
+          grâce à l'achat groupé sécurisé par la Blockchain.
+        </p>
+        <a href="#demo" class="btn-main">Voir comment ça marche</a>
+      </div>
+    </header>
+
+    <section id="demo" class="demo-section">
+      <div class="container demo-grid">
+        <div class="demo-text-column">
+          <h2>Une transparence totale</h2>
+          <p>
+            Grâce à la technologie Blockchain, chaque franc versé est traçable.
+            Fini les doutes sur la gestion des fonds de votre coopérative.
+          </p>
+          <ul class="features">
+            <li>✅ Inscription simplifiée</li>
+            <li>✅ Paiement Mobile Money intégré</li>
+            <li>✅ Registre infalsifiable</li>
+          </ul>
+          <p class="instruction">
+            👉 Testez l'interface sur le simulateur à droite.
+          </p>
+        </div>
+
+        <div class="demo-prototype-column">
+          <div class="iphone-container">
+            <div class="status-bar">
+              <span>16:15</span>
+              <div class="icons">📶 🔋</div>
+            </div>
+
+            <main id="screen1" class="iphone-content">
+              <h1 class="logo-app">CoopEnergie <span class="dot">●</span></h1>
+              <p class="app-text">
+                S'organiser en coopérative permet de réduire les coûts de 25 à
+                40%.
+              </p>
+              <button class="btn-primary" onclick="goToScreen2()">
+                Lancer ma coopérative
+              </button>
+            </main>
+
+            <main id="screen2" class="iphone-content" style="display: none">
+              <div class="back-arrow" onclick="goToScreen1()"><</div>
+              <h3>Création du groupe</h3>
+              <div class="form-group">
+                <input type="text" placeholder="Nom du groupe" />
+                <input type="number" placeholder="Objectif (FCFA)" />
+                <input type="number" placeholder="Nombre de membres" />
+              </div>
+              <button class="btn-yellow" onclick="goToScreen3()">
+                Générer le Smart Contract
+              </button>
+            </main>
+
+            <main id="screen3" class="iphone-content" style="display: none">
+              <div class="back-arrow" onclick="goToScreen2()"><</div>
+              <h4 style="margin: 0">Ma Coopérative - Nexora</h4>
+              <div class="gauge-container">
+                <div class="gauge-body"></div>
+                <div class="gauge-text">
+                  <strong>18 500 FCFA</strong><br /><small>sur 250 000</small>
+                </div>
+              </div>
+              <div class="transaction-list">
+                <div class="item">
+                  <span>Pola Reine</span> <span>5000 FCFA</span>
+                </div>
+                <div class="item">
+                  <span>Bitouka</span> <span>4500 FCFA</span>
+                </div>
+              </div>
+              <button class="btn-primary" style="font-size: 12px">
+                Contribuer
+              </button>
+            </main>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="formulaire" class="form-cta">
+      <h2>Prêt à éclairer votre foyer ?</h2>
+      <p>
+        Répondez à notre enquête pour nous aider à lancer CoopEnergie dans votre
+        quartier.
+      </p>
+      <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSfQVN42EQsrfyhjcRtGvYHjR28lgQDaRJuYN5SY05OoYl9Wrg/viewform?usp=dialog"
+        target="_blank"
+        class="btn-main"
+        >Répondre au formulaire</a
+      >
+    </section>
+
+    <script>
+      function hideAll() {
+        document.getElementById("screen1").style.display = "none";
+        document.getElementById("screen2").style.display = "none";
+        document.getElementById("screen3").style.display = "none";
+      }
+      function goToScreen1() {
+        hideAll();
+        document.getElementById("screen1").style.display = "flex";
+      }
+      function goToScreen2() {
+        hideAll();
+        document.getElementById("screen2").style.display = "flex";
+      }
+      function goToScreen3() {
+        hideAll();
+        document.getElementById("screen3").style.display = "flex";
+      }
+    </script>
+  </body>
+</html>
